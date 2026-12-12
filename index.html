@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Weekly follow-up · Hiring desk</title>
+    <link rel="stylesheet" href="src/style.css" />
+    <script defer src="vendor/papaparse.min.js"></script>
+    <script defer src="src/policy.js"></script>
+    <script defer src="src/engine.js"></script>
+    <script defer src="src/reports.js"></script>
+    <script defer src="src/sample.js"></script>
+    <script defer src="src/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="frame bar">
+        <div class="brand">
+          <svg width="32" height="32" aria-hidden="true" viewBox="0 0 32 32">
+            <rect width="32" height="32" rx="9" fill="#12634f" />
+            <path
+              d="M7 15 16 8 25 15M10 16V24H22V18M14 17l2 2 6-7"
+              fill="none"
+              stroke="#fff"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+            /></svg
+          >Hiring desk
+        </div>
+        <span class="local"
+          ><svg
+            width="16"
+            height="16"
+            aria-hidden="true"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+          >
+            <rect x="4" y="8" width="12" height="10" rx="2" />
+            <path d="M6 8V6a4 4 0 0 1 8 0v2M10 12v2" /></svg
+          >Processed on this device</span
+        >
+      </div>
+    </header>
+    <main class="frame">
+      <div class="intro">
+        <div>
+          <h1>Weekly follow-up</h1>
+          <p>Find applications that need attention and prepare a list for each hiring manager.</p>
+        </div>
+        <label class="date"
+          >Report date<input type="date" id="date" required min="0001-01-01" max="9999-12-31"
+        /></label>
+      </div>
+      <input type="file" id="file" accept=".csv,text/csv" hidden />
+      <section id="start">
+        <div class="hero" id="drop">
+          <div class="heroCopy">
+            <h2>Open your applicant export</h2>
+            <p>
+              Choose a CSV or drop it here. Include all active applications so earlier applicants don’t
+              get missed.
+            </p>
+            <div class="actions">
+              <button class="primary" id="choose">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 20 20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M10 13V2M6 6l4-4 4 4M3 12v5h14v-5" /></svg
+                >Choose CSV
+              </button>
+              <button id="demo">Try sample</button>
+            </div>
+          </div>
+        </div>
+        <noscript>Enable JavaScript in this browser to read a local CSV.</noscript>
+      </section>
+      <section class="filebar" id="loaded" hidden>
+        <span id="source"></span><button id="change">Change CSV</button
+        ><button class="link" id="clear">Clear</button>
+      </section>
+      <p id="error" role="alert" hidden></p>
+      <p id="progress" role="status"></p>
+      <section id="results" hidden>
+        <div id="warnings"></div>
+        <div class="totals" id="totals"></div>
+        <div class="workspace">
+          <nav aria-label="Report views" id="views"></nav>
+          <div class="sheet">
+            <div class="sheetTop">
+              <h2 id="heading"></h2>
+              <div id="share" class="actions">
+                <button id="copy">Copy list</button>
+                <button id="download" class="primary">Download HTML</button>
+              </div>
+            </div>
+            <p id="hint"></p>
+            <div id="feedback" role="status"></div>
+            <div id="table"></div>
+            <div id="pages"></div>
+          </div>
+        </div>
+      </section>
+      <section id="guide">
+        <h2>What gets flagged?</h2>
+        <div class="rules" id="rules">
+          <div>
+            <span class="tag amber">Office only</span>
+            <h3>Records to review</h3>
+            <p>Missing dates, unassigned managers and conflicting records stay off the shared lists.</p>
+          </div>
+        </div>
+        <details>
+          <summary>CSV format and counting rules</summary>
+          <p>
+            Export a comma-separated UTF-8 file with <span id="columns"></span> in any order. Assessment
+            Score is optional. Extra columns are ignored for follow-up.
+          </p>
+          <p>
+            Use 2026-11-12, 12 Nov 2026 or 11/12/2026 (month first). Age starts at zero on the status date
+            and includes weekends. <span id="excluded"></span>
+          </p>
+          <p>
+            Use unique manager names. Check that Status Date means entry into this stage. A status alone
+            can’t confirm whether someone called or booked.
+          </p>
+        </details>
+      </section>
+    </main>
+    <dialog id="manual">
+      <h2>Copy the list manually</h2>
+      <p>Select the text and press Ctrl+C or ⌘C.</p>
+      <textarea readonly aria-label="List to copy"></textarea><button id="close">Close</button>
+    </dialog>
+  </body>
+</html>

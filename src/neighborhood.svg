@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 285" fill="none">
+<defs>
+ <g id="tree"><path d="M0 0c-42 0-15-90 1-103 21 16 36 103-1 103" fill="#77ad90"/><path d="M0 14v-87m0 53-12-17M0-42l10-14" stroke="#236657" stroke-width="2.4"/></g>
+ <g id="bush"><path fill="#34806a" d="M0 0Q-20-32 8-17Q7-46 28-24Q50-51 48-16Q77-22 64 0Z"/></g>
+ <g id="window"><rect width="20" height="27" fill="#f5cc7b" stroke="#276857" stroke-width="2"/><path d="M10 0v27M0 13h20" stroke="#276857" stroke-width="2"/></g>
+</defs>
+<circle cx="398" cy="93" r="60" fill="#ffce76"/>
+<path d="M60 235Q170 96 302 144T590 108V285H60Z" fill="#c5e2cf"/>
+<path d="M125 243Q255 189 405 166T590 119V285H125Z" fill="#9acbb0"/>
+<path d="M240 81h65m-76 0h-14m245-15h88M138 131h54" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<path d="M170 64q9-4 16 4 5-10 14-9M205 39q6-3 12 3 4-8 11-7" stroke="#306b5c" stroke-width="2.4" stroke-linecap="round"/>
+<use href="#tree" transform="translate(531 199) scale(1.43)"/><use href="#tree" transform="translate(570 185) scale(.92)"/>
+<use href="#tree" transform="translate(241 205) scale(1.22)"/>
+<g stroke="#275f51" stroke-width="2.5" stroke-linejoin="round">
+ <path d="M436 132V82h19v50Z" fill="#faf7df"/>
+ <path d="M331 161H502v75H331Z" fill="#e6ecd6"/>
+ <path d="M270 163l62-65h119l63 65Z" fill="#347765"/>
+ <path d="M266 166l65-68 63 68v70H266Z" fill="#fff8e7"/>
+ <path d="M253 168l78-81 77 81" stroke-width="8"/>
+ <path d="M317 236v-52h28v52" fill="#619f88"/>
+ <path d="M274 235h223M312 229h38v6h-38Z" fill="#fff"/>
+ <circle cx="331" cy="145" r="12" fill="#f5cc7b"/>
+ <path d="M319 145h24m-12-12v24M405 213h86m-86 9h86" opacity=".6"/>
+</g>
+<use href="#window" x="281" y="183"/><use href="#window" x="359" y="183"/><use href="#window" x="414" y="177"/><use href="#window" x="460" y="177"/>
+<use href="#tree" transform="translate(177 245) scale(.85)"/>
+<path d="M0 285Q206 217 331 236Q482 231 590 181V285" fill="#78b596"/>
+<use href="#bush" x="200" y="243"/><use href="#bush" x="386" y="237"/><use href="#bush" x="502" y="220"/>
+<path d="M315 236h34q-8 13 71 23t65 26H375q4-10-43-19t-17-30" fill="#fdf4d8"/>
+<path d="M0 285Q94 247 174 264T289 285M435 285q47-49 155-59v59" fill="#367b66"/>
+<path d="M535 262l6-11m-12 10-4-6M98 279l9-8m0 8 8-4M264 262l3-9m-10 7-3-7" stroke="#c6e2b9" stroke-width="3" stroke-linecap="round"/>
+</svg>

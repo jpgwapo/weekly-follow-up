@@ -1,0 +1,59 @@
+v23.9.0
+TZ=Asia/Manila
+✔ sample matches the independent ledger for all 47 source records (11.966084ms)
+✔ reversing the sample preserves actionable content and routing (1.676084ms)
+✔ both priority stages trigger at day 3 and all other open stages at day 8 (1.443542ms)
+✔ calendar dates use month-first slashes, day zero, leap years and clock changes (0.357959ms)
+✔ another customer can change a header, status and threshold without changing the defaults (0.220208ms)
+✔ header order, optional score, unknown columns, BOM, quotes, Unicode and multiline values (0.294333ms)
+✔ case and extra spaces do not split a manager or a stage, and the oldest application comes first (0.16275ms)
+✔ empty data, missing or ambiguous headers and unrecoverable CSV fail safely (0.369458ms)
+✔ short and blank rows remain visible, while an ordinary final newline adds no row (0.333666ms)
+✔ missing fields, unsupported stages and incomplete identities cannot be merged or routed (0.5115ms)
+✔ an exact duplicate, a different job and another person with the same name stay distinct (0.535708ms)
+✔ conflicting candidate-job rows, including later rejection, are held even in reverse order (0.3225ms)
+✔ reconciliation rejects losing, repeating, adding or misrouting records despite balanced counts (0.28525ms)
+✔ entire manager outputs omit private fields, exceptions and the same person’s other job (0.413333ms)
+✔ manager HTML treats markup as text and does not load scripts or remote resources (1.444667ms)
+✔ 12,000 synthetic rows across three managers retain every ID and expected count (56.258333ms)
+ℹ 12,000 rows processed in 50 ms
+✔ the demo is an exact copy of the file used by the independent checks (0.252208ms)
+✔ messy demonstration keeps a review pair, two namesakes and both jobs correctly separated (0.37225ms)
+✔ formatting differences and unrelated columns do not inflate the count (0.135834ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 133.116375
+TZ=America/New_York
+✔ sample matches the independent ledger for all 47 source records (12.771333ms)
+✔ reversing the sample preserves actionable content and routing (1.334917ms)
+✔ both priority stages trigger at day 3 and all other open stages at day 8 (1.509375ms)
+✔ calendar dates use month-first slashes, day zero, leap years and clock changes (0.383166ms)
+✔ another customer can change a header, status and threshold without changing the defaults (0.24125ms)
+✔ header order, optional score, unknown columns, BOM, quotes, Unicode and multiline values (0.317375ms)
+✔ case and extra spaces do not split a manager or a stage, and the oldest application comes first (0.312416ms)
+✔ empty data, missing or ambiguous headers and unrecoverable CSV fail safely (0.466167ms)
+✔ short and blank rows remain visible, while an ordinary final newline adds no row (0.371541ms)
+✔ missing fields, unsupported stages and incomplete identities cannot be merged or routed (0.447417ms)
+✔ an exact duplicate, a different job and another person with the same name stay distinct (0.468583ms)
+✔ conflicting candidate-job rows, including later rejection, are held even in reverse order (0.293084ms)
+✔ reconciliation rejects losing, repeating, adding or misrouting records despite balanced counts (0.287ms)
+✔ entire manager outputs omit private fields, exceptions and the same person’s other job (0.28475ms)
+✔ manager HTML treats markup as text and does not load scripts or remote resources (1.258833ms)
+✔ 12,000 synthetic rows across three managers retain every ID and expected count (57.785584ms)
+ℹ 12,000 rows processed in 52 ms
+✔ the demo is an exact copy of the file used by the independent checks (0.265292ms)
+✔ messy demonstration keeps a review pair, two namesakes and both jobs correctly separated (0.603166ms)
+✔ formatting differences and unrelated columns do not inflate the count (0.130208ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 135.27
